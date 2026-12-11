@@ -20,7 +20,7 @@ public class Cliente {
     private List<DireccionEnvio> direccionesEnvio;
 
     public Cliente() {
-        
+        this.direccionesEnvio = new ArrayList<>();
     }
 
     public Cliente(String nombre, String apellido, String numeroDocumento, String direccion, String telefono, String correo, TipoDocumento tipoDocumento, CategoriaCliente categoria) {

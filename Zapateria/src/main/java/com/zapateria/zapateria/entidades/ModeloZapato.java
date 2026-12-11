@@ -7,16 +7,16 @@ public class ModeloZapato {
 
     private String referencia;
     private String nombre;
-    private List<VarianteZapato> variantes;
+    private List<VarianteZapato> varianteZapato;
 
     public ModeloZapato() {
-        this.variantes = new ArrayList<>();
+        this.varianteZapato = new ArrayList<>();
     }
 
     public ModeloZapato(String referencia, String nombre) {
         this.referencia = referencia;
         this.nombre = nombre;
-        this.variantes = new ArrayList<>();
+        this.varianteZapato = new ArrayList<>();
     }
 
     public String getReferencia() {
@@ -35,12 +35,12 @@ public class ModeloZapato {
         this.nombre = nombre;
     }
 
-    public List<VarianteZapato> getVariantes() {
-        return variantes;
+    public List<VarianteZapato> getVarianteZapato() {
+        return varianteZapato;
     }
 
-    public void setVariantes(List<VarianteZapato> variantes) {
-        this.variantes = variantes;
+    public void setVarianteZapato(List<VarianteZapato> varianteZapato) {
+        this.varianteZapato = varianteZapato;
     }
 
     @Override

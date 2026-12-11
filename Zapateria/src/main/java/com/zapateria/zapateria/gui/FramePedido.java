@@ -172,8 +172,14 @@ public class FramePedido extends javax.swing.JFrame {
         }
         try {
             Pedido pedido = new Pedido();
-            pedido.setCliente((Cliente) lstCliente.getSelectedItem());
-            pedido.setDireccionEnvio((DireccionEnvio) lstDireccionDeEnvio.getSelectedItem());
+            
+            Cliente cliente = (Cliente) lstCliente.getSelectedItem();
+            DireccionEnvio direccion = (DireccionEnvio) lstDireccionDeEnvio.getSelectedItem();
+
+            if (!direccion.getCliente().equals(cliente)) {
+                avisar("La dirección no pertenece al cliente seleccionado");
+                return;
+            }
             
             pedido.setFecha(Date.from(
                 LocalDate.parse(txtFecha.getText().trim())

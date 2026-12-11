@@ -6,9 +6,9 @@ import com.zapateria.zapateria.entidades.*;
 import java.time.LocalDate;
 import java.time.ZoneId;
 import java.util.Date;
-import java.util.HashSet;
 
 import javax.swing.JOptionPane;
+import javax.swing.DefaultComboBoxModel;
 
 public class FrameDevolucion extends javax.swing.JFrame {
 
@@ -19,6 +19,20 @@ public class FrameDevolucion extends javax.swing.JFrame {
 
     private void avisar(String mensaje) {
         JOptionPane.showMessageDialog(this, mensaje);
+    }
+    
+    private void cargarDetallesFactura(Factura factura) {
+        DefaultComboBoxModel<Object> modelo =
+                new DefaultComboBoxModel<>();
+
+        for (DetallePedido detalle : DataBase.listaDetallePedido) {
+            if (detalle.getPedido() != null
+                    && detalle.getPedido().equals(factura.getPedido())) {
+                modelo.addElement(detalle);
+            }
+        }
+
+        lstDetallePedido.setModel(modelo);
     }
 
     @SuppressWarnings("unchecked")
@@ -184,8 +198,16 @@ public class FrameDevolucion extends javax.swing.JFrame {
         }
         try {
             Devolucion devolucion = new Devolucion();
-            devolucion.setFactura((Factura) lstFactura.getSelectedItem());
-            devolucion.setDetallePedido((DetallePedido) lstDetallePedido.getSelectedItem());
+            
+            Factura factura = (Factura) lstFactura.getSelectedItem();
+            DetallePedido detalle = (DetallePedido) lstDetallePedido.getSelectedItem();
+            
+            if (!factura.getPedido().equals(detalle.getPedido())) {
+                avisar("El detalle no pertenece a la factura seleccionada");
+                return;
+            }
+            
+            devolucion.setDetallePedido(detalle);
             
             LocalDate fecha = LocalDate.parse(txtFecha.getText().trim());
             Date fecha_dev = Date.from(fecha.atStartOfDay(ZoneId.systemDefault()).toInstant());
@@ -218,8 +240,14 @@ public class FrameDevolucion extends javax.swing.JFrame {
     }//GEN-LAST:event_btnActualizarFacturaActionPerformed
 
     private void btnActualizarDetallePedidoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnActualizarDetallePedidoActionPerformed
-        lstDetallePedido.setModel(new javax.swing.DefaultComboBoxModel<>(DataBase.listaDetallePedido.toArray()));
-        lstDetallePedido.setSelectedIndex(-1);
+        Factura factura = (Factura) lstFactura.getSelectedItem();
+
+        if (factura == null) {
+            avisar("Primero seleccione una factura");
+            return;
+        }
+
+        cargarDetallesFactura(factura);
     }//GEN-LAST:event_btnActualizarDetallePedidoActionPerformed
 
     // Variables declaration - do not modify//GEN-BEGIN:variables

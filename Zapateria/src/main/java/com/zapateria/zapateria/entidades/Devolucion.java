@@ -10,19 +10,17 @@ public class Devolucion {
     private String estado;
     
     private DetallePedido detallePedido;
-    private Factura factura;
     private NotaCredito notaCredito;
 
     public Devolucion() {
     }
 
-    public Devolucion(Date fecha, String motivo, int cantidadDevuelta, String estado, DetallePedido detallePedido, Factura factura, NotaCredito notaCredito) {
+    public Devolucion(Date fecha, String motivo, int cantidadDevuelta, String estado, DetallePedido detallePedido, NotaCredito notaCredito) {
         this.fecha = fecha;
         this.motivo = motivo;
         this.cantidadDevuelta = cantidadDevuelta;
         this.estado = estado;
         this.detallePedido = detallePedido;
-        this.factura = factura;
         this.notaCredito = notaCredito;
     }
 
@@ -66,14 +64,6 @@ public class Devolucion {
         this.detallePedido = detallePedido;
     }
 
-    public Factura getFactura() {
-        return factura;
-    }
-
-    public void setFactura(Factura factura) {
-        this.factura = factura;
-    }
-
     public NotaCredito getNotaCredito() {
         return notaCredito;
     }
@@ -81,5 +71,4 @@ public class Devolucion {
     public void setNotaCredito(NotaCredito notaCredito) {
         this.notaCredito = notaCredito;
     }
-
 }

@@ -9,18 +9,20 @@ public class VarianteZapato {
     private String color;
     private double precioUnitario;
     private int stock;
-    private List<FichaTecnica> fichasTecnicas;
+    private ModeloZapato modeloZapato;
+    private List<FichaTecnica> fichaTecnica;
 
     public VarianteZapato() {
-        this.fichasTecnicas = new ArrayList<>();
+        this.fichaTecnica = new ArrayList<>();
     }
 
-    public VarianteZapato(String talla, String color, double precioUnitario, int stock) {
+    public VarianteZapato(String talla, String color, double precioUnitario, int stock, FichaTecnica fichaTecnica, ModeloZapato modeloZapato) {
         this.talla = talla;
         this.color = color;
         this.precioUnitario = precioUnitario;
         this.stock = stock;
-        this.fichasTecnicas = new ArrayList<>();
+        this.fichaTecnica = new ArrayList<>();
+        this.modeloZapato = modeloZapato;
     }
 
     public String getTalla() {
@@ -55,16 +57,23 @@ public class VarianteZapato {
         this.stock = stock;
     }
 
-    public List<FichaTecnica> getFichasTecnicas() {
-        return fichasTecnicas;
+    public ModeloZapato getModeloZapato() {
+        return modeloZapato;
     }
 
-    public void setFichasTecnicas(List<FichaTecnica> fichasTecnicas) {
-        this.fichasTecnicas = fichasTecnicas;
+    public void setModeloZapato(ModeloZapato modeloZapato) {
+        this.modeloZapato = modeloZapato;
     }
 
+    public List<FichaTecnica> getFichaTecnica() {
+        return fichaTecnica;
+    }
+
+    public void setFichaTecnica(List<FichaTecnica> fichaTecnica) {
+        this.fichaTecnica = fichaTecnica;
+    }
+    
     public void agregarFichaTecnica(FichaTecnica item) {
-        this.fichasTecnicas.add(item);
+        this.fichaTecnica.add(item);
     }
-
 }

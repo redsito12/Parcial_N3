@@ -129,12 +129,30 @@ public class FrameFichaTecnica extends javax.swing.JFrame {
             return;
         }
         try {
-            FichaTecnica fichaTecnica = new FichaTecnica();
-            fichaTecnica.setVarianteZapato((VarianteZapato) lstVarianteZapato.getSelectedItem());
-            fichaTecnica.setMateriaPrima((MateriaPrima) lstMateriaPrima.getSelectedItem());
-            fichaTecnica.setCantidadRequerida(Double.parseDouble(txtCantidadRequerida.getText().trim()));
-            DataBase.listaFichaTecnica.add(fichaTecnica);
-            avisar("Registro guardado en Ficha Tecnica");
+            VarianteZapato variante = (VarianteZapato) lstVarianteZapato.getSelectedItem();
+
+            FichaTecnica ficha = new FichaTecnica();
+
+            ficha.setVarianteZapato(variante);
+
+            ficha.setMateriaPrima((MateriaPrima) lstMateriaPrima.getSelectedItem());
+
+            double cantidad = Double.parseDouble(
+                txtCantidadRequerida.getText().trim()
+            );
+
+            if (cantidad <= 0) {
+                avisar("La cantidad requerida debe ser mayor que cero");
+                return;
+            }
+
+            ficha.setCantidadRequerida(cantidad);
+
+            variante.agregarFichaTecnica(ficha);
+            DataBase.listaFichaTecnica.add(ficha);
+
+            avisar("Registro guardado en Ficha Técnica");
+            
         } catch (NumberFormatException e) {
             avisar("Revise los campos numéricos");
         } catch (java.time.format.DateTimeParseException e) {

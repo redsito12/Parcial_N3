@@ -15,7 +15,8 @@ public class Contrato {
     public Contrato() {
     }
 
-    public Contrato(Date fechaInicio, 
+    public Contrato(
+            Date fechaInicio, 
             Date fechaFin, 
             double salarioPactado, 
             TipoContrato tipoContrato,
@@ -25,6 +26,7 @@ public class Contrato {
         this.fechaFin = fechaFin;
         this.salarioPactado = salarioPactado;
         this.tipoContrato = tipoContrato;
+        this.trabajador = trabajador;
     }
 
     public Date getFechaInicio() {

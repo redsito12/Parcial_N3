@@ -9,14 +9,17 @@ public class NotaCredito {
     private Date fecha;
     private double valor;
 
+    private Devolucion devolucion;
+    
     public NotaCredito() {
     }
 
-    public NotaCredito(String numero, Date fecha, double valor, Factura factura) {
+    public NotaCredito(String numero, Date fecha, double valor, Factura factura, Devolucion devolucion) {
         this.numero = numero;
         this.fecha = fecha;
         this.valor = valor;
         this.factura = factura;
+        this.devolucion = devolucion;
     }
 
     public String getNumero() {
@@ -51,6 +54,14 @@ public class NotaCredito {
         this.factura = factura;
     }
 
+    public Devolucion getDevolucion() {
+        return devolucion;
+    }
+
+    public void setDevolucion(Devolucion devolucion) {
+        this.devolucion = devolucion;
+    }
+   
     @Override
     public String toString() {
         return numero;

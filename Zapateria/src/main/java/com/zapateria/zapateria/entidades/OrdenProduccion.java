@@ -9,7 +9,7 @@ public class OrdenProduccion {
     private VarianteZapato varianteZapato;
     private Trabajador trabajador;
     private Pedido pedido;
-    private List<EtapaProduccion> etapas;
+    private List<EtapaProduccion> etapa;
     
     private Date fechaInicio;
     private Date fechaEstimadaEntrega;
@@ -18,7 +18,7 @@ public class OrdenProduccion {
     private String estado;
 
     public OrdenProduccion() {
-        this.etapas = new ArrayList<>();
+        this.etapa = new ArrayList<>();
     }
 
     public OrdenProduccion(Date fechaInicio, Date fechaEstimadaEntrega, int cantidad, String estado, VarianteZapato variante, Trabajador encargado, Pedido pedido) {
@@ -29,7 +29,7 @@ public class OrdenProduccion {
         this.varianteZapato = variante;
         this.trabajador = encargado;
         this.pedido = pedido;
-        this.etapas = new ArrayList<>();
+        this.etapa = new ArrayList<>();
     }
 
     public Date getFechaInicio() {
@@ -88,16 +88,16 @@ public class OrdenProduccion {
         this.pedido = pedido;
     }
 
-    public List<EtapaProduccion> getEtapas() {
-        return etapas;
+    public List<EtapaProduccion> getEtapa() {
+        return etapa;
     }
 
-    public void setEtapa(List<EtapaProduccion> etapas) {
-        this.etapas = etapas;
+    public void setEtapa(List<EtapaProduccion> etapa) {
+        this.etapa = etapa;
     }
 
     public void agregarEtapa(EtapaProduccion item) {
-        this.etapas.add(item);
+        this.etapa.add(item);
     }
 
 }

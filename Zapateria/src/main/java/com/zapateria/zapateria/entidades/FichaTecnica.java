@@ -9,7 +9,12 @@ public class FichaTecnica {
     public FichaTecnica() {
     }
 
-    public FichaTecnica(VarianteZapato varianteZapato, double cantidadRequerida, MateriaPrima materiaPrima) {
+    public FichaTecnica(
+            VarianteZapato varianteZapato, 
+            double cantidadRequerida, 
+            MateriaPrima materiaPrima) {
+        
+        this.varianteZapato = varianteZapato;
         this.cantidadRequerida = cantidadRequerida;
         this.materiaPrima = materiaPrima;
     }

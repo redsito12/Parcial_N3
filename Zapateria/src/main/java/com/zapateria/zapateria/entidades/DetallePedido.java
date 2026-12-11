@@ -10,9 +10,16 @@ public class DetallePedido {
     public DetallePedido() {
     }
 
-    public DetallePedido(double precioUnitario, int cantidad, VarianteZapato variante, Pedido pedido) {
+    public DetallePedido(
+            double precioUnitario, 
+            VarianteZapato variante, 
+            int cantidad, 
+            Pedido pedido) {
+        
         this.precioUnitario = precioUnitario;
         this.variante = variante;
+        this.cantidad = cantidad;
+        this.pedido = pedido;
     }
 
     public double getPrecioUnitario() {
@@ -46,5 +53,6 @@ public class DetallePedido {
     public void setPedido(Pedido pedido) {
         this.pedido = pedido;
     }
+    
     
 }

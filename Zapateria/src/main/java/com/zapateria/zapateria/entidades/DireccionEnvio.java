@@ -4,7 +4,6 @@ public class DireccionEnvio {
 
     private String direccion;
     private Ciudad ciudad;
-    private Departamento departamento;
     private String contacto;
     private Cliente cliente;
 
@@ -15,13 +14,11 @@ public class DireccionEnvio {
             String direccion, 
             String contacto, 
             Ciudad ciudad, 
-            Departamento departamento,
             Cliente cliente
     ) {
         this.direccion = direccion;
         this.contacto = contacto;
         this.ciudad = ciudad;
-        this.departamento = departamento;
         this.cliente = cliente;
     }
 
@@ -48,15 +45,7 @@ public class DireccionEnvio {
     public void setCiudad(Ciudad ciudad) {
         this.ciudad = ciudad;
     }
-
-    public Departamento getDepartamento() {
-        return departamento;
-    }
-
-    public void setDepartamento(Departamento departamento) {
-        this.departamento = departamento;
-    }
-
+    
     public Cliente getCliente() {
         return cliente;
     }

@@ -23,7 +23,7 @@
   <Layout>
     <DimensionLayout dim="0">
       <Group type="103" groupAlignment="0" attributes="0">
-          <Group type="102" attributes="0">
+          <Group type="102" alignment="0" attributes="0">
               <EmptySpace min="-2" pref="20" max="-2" attributes="0"/>
               <Group type="103" groupAlignment="0" attributes="0">
                   <Component id="lblTitulo" min="-2" pref="683" max="-2" attributes="0"/>
@@ -37,7 +37,7 @@
                   <Group type="102" attributes="0">
                       <Component id="lblMateriaPrima" min="-2" pref="300" max="-2" attributes="0"/>
                       <EmptySpace min="-2" pref="10" max="-2" attributes="0"/>
-                      <Component id="lstMateriaPrima" min="-2" pref="258" max="-2" attributes="0"/>
+                      <Component id="lstLoteMateriaPrima" min="-2" pref="258" max="-2" attributes="0"/>
                       <EmptySpace min="-2" pref="10" max="-2" attributes="0"/>
                       <Component id="btnActualizarMateriaPrima" min="-2" pref="105" max="-2" attributes="0"/>
                   </Group>
@@ -62,7 +62,7 @@
           <Group type="102" attributes="0">
               <EmptySpace min="-2" pref="25" max="-2" attributes="0"/>
               <Component id="lblTitulo" min="-2" pref="36" max="-2" attributes="0"/>
-              <EmptySpace min="-2" pref="25" max="-2" attributes="0"/>
+              <EmptySpace min="-2" pref="31" max="-2" attributes="0"/>
               <Group type="103" groupAlignment="0" attributes="0">
                   <Component id="lblRecepcion" min="-2" pref="32" max="-2" attributes="0"/>
                   <Component id="lstRecepcion" min="-2" pref="32" max="-2" attributes="0"/>
@@ -71,7 +71,7 @@
               <EmptySpace min="-2" pref="10" max="-2" attributes="0"/>
               <Group type="103" groupAlignment="0" attributes="0">
                   <Component id="lblMateriaPrima" min="-2" pref="32" max="-2" attributes="0"/>
-                  <Component id="lstMateriaPrima" min="-2" pref="32" max="-2" attributes="0"/>
+                  <Component id="lstLoteMateriaPrima" min="-2" pref="32" max="-2" attributes="0"/>
                   <Component id="btnActualizarMateriaPrima" min="-2" pref="32" max="-2" attributes="0"/>
               </Group>
               <EmptySpace min="-2" pref="10" max="-2" attributes="0"/>
@@ -84,7 +84,7 @@
                   <Component id="btnRegistrar" min="-2" pref="32" max="-2" attributes="0"/>
                   <Component id="btnLimpiar" min="-2" pref="32" max="-2" attributes="0"/>
               </Group>
-              <EmptySpace min="-2" pref="25" max="-2" attributes="0"/>
+              <EmptySpace pref="17" max="32767" attributes="0"/>
           </Group>
       </Group>
     </DimensionLayout>
@@ -130,10 +130,10 @@
         <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
           <Font name="Segoe UI" size="18" style="0"/>
         </Property>
-        <Property name="text" type="java.lang.String" value="Materia prima:"/>
+        <Property name="text" type="java.lang.String" value="Lote Materia Prima:"/>
       </Properties>
     </Component>
-    <Component class="javax.swing.JComboBox" name="lstMateriaPrima">
+    <Component class="javax.swing.JComboBox" name="lstLoteMateriaPrima">
       <Properties>
         <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
           <StringArray count="0"/>

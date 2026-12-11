@@ -146,12 +146,19 @@ public class FrameDireccionEnvio extends javax.swing.JFrame {
         }
         try {
             DireccionEnvio direccionEnvio = new DireccionEnvio();
-            direccionEnvio.setCliente((Cliente) lstCliente.getSelectedItem());
+            
+            Cliente cliente = (Cliente) lstCliente.getSelectedItem();
+            direccionEnvio.setCliente(cliente);
+            cliente.agregarDireccionEnvio(direccionEnvio);
+            
             direccionEnvio.setDireccion(txtDireccion.getText().trim());
             direccionEnvio.setCiudad((Ciudad) lstCiudad.getSelectedItem());
             direccionEnvio.setContacto(txtContacto.getText().trim());
+            
             DataBase.listaDireccionEnvio.add(direccionEnvio);
+            
             avisar("Registro guardado en Direccion Envio");
+            
         } catch (NumberFormatException e) {
             avisar("Revise los campos numéricos");
         } catch (java.time.format.DateTimeParseException e) {

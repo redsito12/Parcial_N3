@@ -24,7 +24,7 @@ public class FrameDetalleRecepcion extends javax.swing.JFrame {
         lstRecepcion = new javax.swing.JComboBox<>();
         btnActualizarRecepcion = new javax.swing.JButton();
         lblMateriaPrima = new javax.swing.JLabel();
-        lstMateriaPrima = new javax.swing.JComboBox<>();
+        lstLoteMateriaPrima = new javax.swing.JComboBox<>();
         btnActualizarMateriaPrima = new javax.swing.JButton();
         lblCantidadRecibida = new javax.swing.JLabel();
         txtCantidadRecibida = new javax.swing.JTextField();
@@ -36,20 +36,25 @@ public class FrameDetalleRecepcion extends javax.swing.JFrame {
         lblTitulo.setFont(new java.awt.Font("Segoe UI", 1, 24)); // NOI18N
         lblTitulo.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
         lblTitulo.setText("Detalle Recepcion");
+
         lblRecepcion.setFont(new java.awt.Font("Segoe UI", 0, 18)); // NOI18N
         lblRecepcion.setText("Recepción:");
-        lstRecepcion.setModel(new javax.swing.DefaultComboBoxModel<>(new Object[] {  }));
+
         btnActualizarRecepcion.setText("Actualizar");
         btnActualizarRecepcion.addActionListener(this::btnActualizarRecepcionActionPerformed);
+
         lblMateriaPrima.setFont(new java.awt.Font("Segoe UI", 0, 18)); // NOI18N
-        lblMateriaPrima.setText("Materia prima:");
-        lstMateriaPrima.setModel(new javax.swing.DefaultComboBoxModel<>(new Object[] {  }));
+        lblMateriaPrima.setText("Lote Materia Prima:");
+
         btnActualizarMateriaPrima.setText("Actualizar");
         btnActualizarMateriaPrima.addActionListener(this::btnActualizarMateriaPrimaActionPerformed);
+
         lblCantidadRecibida.setFont(new java.awt.Font("Segoe UI", 0, 18)); // NOI18N
         lblCantidadRecibida.setText("Cantidad recibida:");
+
         btnRegistrar.setText("Registrar");
         btnRegistrar.addActionListener(this::btnRegistrarActionPerformed);
+
         btnLimpiar.setText("Limpiar");
         btnLimpiar.addActionListener(this::btnLimpiarActionPerformed);
 
@@ -70,7 +75,7 @@ public class FrameDetalleRecepcion extends javax.swing.JFrame {
                     .addGroup(layout.createSequentialGroup()
                         .addComponent(lblMateriaPrima, javax.swing.GroupLayout.PREFERRED_SIZE, 300, javax.swing.GroupLayout.PREFERRED_SIZE)
                         .addGap(10, 10, 10)
-                        .addComponent(lstMateriaPrima, javax.swing.GroupLayout.PREFERRED_SIZE, 258, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addComponent(lstLoteMateriaPrima, javax.swing.GroupLayout.PREFERRED_SIZE, 258, javax.swing.GroupLayout.PREFERRED_SIZE)
                         .addGap(10, 10, 10)
                         .addComponent(btnActualizarMateriaPrima, javax.swing.GroupLayout.PREFERRED_SIZE, 105, javax.swing.GroupLayout.PREFERRED_SIZE))
                     .addGroup(layout.createSequentialGroup()
@@ -88,9 +93,8 @@ public class FrameDetalleRecepcion extends javax.swing.JFrame {
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(layout.createSequentialGroup()
                 .addGap(25, 25, 25)
-                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(lblTitulo, javax.swing.GroupLayout.PREFERRED_SIZE, 36, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addGap(25, 25, 25)
+                .addComponent(lblTitulo, javax.swing.GroupLayout.PREFERRED_SIZE, 36, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(31, 31, 31)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addComponent(lblRecepcion, javax.swing.GroupLayout.PREFERRED_SIZE, 32, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addComponent(lstRecepcion, javax.swing.GroupLayout.PREFERRED_SIZE, 32, javax.swing.GroupLayout.PREFERRED_SIZE)
@@ -98,30 +102,30 @@ public class FrameDetalleRecepcion extends javax.swing.JFrame {
                 .addGap(10, 10, 10)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addComponent(lblMateriaPrima, javax.swing.GroupLayout.PREFERRED_SIZE, 32, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(lstMateriaPrima, javax.swing.GroupLayout.PREFERRED_SIZE, 32, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(lstLoteMateriaPrima, javax.swing.GroupLayout.PREFERRED_SIZE, 32, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addComponent(btnActualizarMateriaPrima, javax.swing.GroupLayout.PREFERRED_SIZE, 32, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addGap(10, 10, 10)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addComponent(lblCantidadRecibida, javax.swing.GroupLayout.PREFERRED_SIZE, 32, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addComponent(txtCantidadRecibida, javax.swing.GroupLayout.PREFERRED_SIZE, 32, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addGap(10, 10, 10)
-                .addGap(15, 15, 15)
+                .addGap(25, 25, 25)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addComponent(btnRegistrar, javax.swing.GroupLayout.PREFERRED_SIZE, 32, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addComponent(btnLimpiar, javax.swing.GroupLayout.PREFERRED_SIZE, 32, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addGap(25, 25, 25))
+                .addContainerGap(17, Short.MAX_VALUE))
         );
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
     private void btnRegistrarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnRegistrarActionPerformed
+
         if (lstRecepcion.getSelectedItem() == null) {
             avisar("Seleccione: Recepción");
             return;
         }
-        if (lstMateriaPrima.getSelectedItem() == null) {
-            avisar("Seleccione: Materia prima");
+        if (lstLoteMateriaPrima.getSelectedItem() == null) {
+            avisar("Seleccione: Lote Materia Prima");
             return;
         }
         if (txtCantidadRecibida.getText().trim().isEmpty()) {
@@ -129,22 +133,36 @@ public class FrameDetalleRecepcion extends javax.swing.JFrame {
             return;
         }
         try {
-            DetalleRecepcion detalleRecepcion = new DetalleRecepcion();
-            detalleRecepcion.setRecepcion((RecepcionCompra) lstRecepcion.getSelectedItem());
-            detalleRecepcion.setMateriaPrima((MateriaPrima) lstMateriaPrima.getSelectedItem());
-            detalleRecepcion.setCantidadRecibida(Double.parseDouble(txtCantidadRecibida.getText().trim()));
-            DataBase.listaDetalleRecepcion.add(detalleRecepcion);
+            DetalleRecepcion detalle = new DetalleRecepcion();
+
+            detalle.setRecepcion(
+                (RecepcionCompra) lstRecepcion.getSelectedItem()
+            );
+
+            detalle.setLote(
+                (LoteMateriaPrima) lstLoteMateriaPrima.getSelectedItem()
+            );
+            
+            double cantidad = Double.parseDouble(txtCantidadRecibida.getText().trim());
+
+            if (cantidad <= 0) {
+                avisar("La cantidad recibida debe ser mayor que cero");
+                return;
+            }
+
+            detalle.setCantidadRecibida(cantidad);
+            
+            DataBase.listaDetalleRecepcion.add(detalle);
+            
             avisar("Registro guardado en Detalle Recepcion");
         } catch (NumberFormatException e) {
             avisar("Revise los campos numéricos");
-        } catch (java.time.format.DateTimeParseException e) {
-            avisar("Las fechas deben ser AAAA-MM-DD");
         }
     }//GEN-LAST:event_btnRegistrarActionPerformed
 
     private void btnLimpiarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnLimpiarActionPerformed
         lstRecepcion.setSelectedIndex(-1);
-        lstMateriaPrima.setSelectedIndex(-1);
+        lstLoteMateriaPrima.setSelectedIndex(-1);
         txtCantidadRecibida.setText("");
     }//GEN-LAST:event_btnLimpiarActionPerformed
 
@@ -154,21 +172,21 @@ public class FrameDetalleRecepcion extends javax.swing.JFrame {
     }//GEN-LAST:event_btnActualizarRecepcionActionPerformed
 
     private void btnActualizarMateriaPrimaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnActualizarMateriaPrimaActionPerformed
-        lstMateriaPrima.setModel(new javax.swing.DefaultComboBoxModel<>(DataBase.listaMateriaPrima.toArray()));
-        lstMateriaPrima.setSelectedIndex(-1);
+        lstLoteMateriaPrima.setModel(new javax.swing.DefaultComboBoxModel<>(DataBase.listaMateriaPrima.toArray()));
+        lstLoteMateriaPrima.setSelectedIndex(-1);
     }//GEN-LAST:event_btnActualizarMateriaPrimaActionPerformed
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
-    private javax.swing.JLabel lblTitulo;
-    private javax.swing.JLabel lblRecepcion;
-    private javax.swing.JComboBox<Object> lstRecepcion;
-    private javax.swing.JButton btnActualizarRecepcion;
-    private javax.swing.JLabel lblMateriaPrima;
-    private javax.swing.JComboBox<Object> lstMateriaPrima;
     private javax.swing.JButton btnActualizarMateriaPrima;
-    private javax.swing.JLabel lblCantidadRecibida;
-    private javax.swing.JTextField txtCantidadRecibida;
-    private javax.swing.JButton btnRegistrar;
+    private javax.swing.JButton btnActualizarRecepcion;
     private javax.swing.JButton btnLimpiar;
+    private javax.swing.JButton btnRegistrar;
+    private javax.swing.JLabel lblCantidadRecibida;
+    private javax.swing.JLabel lblMateriaPrima;
+    private javax.swing.JLabel lblRecepcion;
+    private javax.swing.JLabel lblTitulo;
+    private javax.swing.JComboBox<Object> lstLoteMateriaPrima;
+    private javax.swing.JComboBox<Object> lstRecepcion;
+    private javax.swing.JTextField txtCantidadRecibida;
     // End of variables declaration//GEN-END:variables
 }

@@ -1,32 +1,23 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 package com.zapateria.zapateria.entidades;
 
 import java.util.Date;
 
-/**
- *
- * @author Yesid
- */
 public class Contrato {
-
+    
+    private TipoContrato tipoContrato;
+    
     private Date fechaInicio;
     private Date fechaFin;
     private double salarioPactado;
-    private TipoContrato tipoContrato;
-    private Trabajador trabajador;
 
     public Contrato() {
     }
 
-    public Contrato(Date fechaInicio, Date fechaFin, double salarioPactado, TipoContrato tipoContrato, Trabajador trabajador) {
+    public Contrato(Date fechaInicio, Date fechaFin, double salarioPactado, TipoContrato tipoContrato) {
         this.fechaInicio = fechaInicio;
         this.fechaFin = fechaFin;
         this.salarioPactado = salarioPactado;
         this.tipoContrato = tipoContrato;
-        this.trabajador = trabajador;
     }
 
     public Date getFechaInicio() {
@@ -60,13 +51,4 @@ public class Contrato {
     public void setTipoContrato(TipoContrato tipoContrato) {
         this.tipoContrato = tipoContrato;
     }
-
-    public Trabajador getTrabajador() {
-        return trabajador;
-    }
-
-    public void setTrabajador(Trabajador trabajador) {
-        this.trabajador = trabajador;
-    }
-
 }

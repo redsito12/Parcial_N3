@@ -1,26 +1,20 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 package com.zapateria.zapateria.entidades;
 
-/**
- *
- * @author Yesid
- */
 public class Bodega {
 
     private String codigo;
     private String nombre;
     private String ubicacion;
+    private LoteMateriaPrima loteMateriaPrima;
 
     public Bodega() {
     }
 
-    public Bodega(String codigo, String nombre, String ubicacion) {
+    public Bodega(String codigo, String nombre, String ubicacion, LoteMateriaPrima loteMateriaPrima) {
         this.codigo = codigo;
         this.nombre = nombre;
         this.ubicacion = ubicacion;
+        this.loteMateriaPrima = loteMateriaPrima;
     }
 
     public String getCodigo() {
@@ -47,6 +41,14 @@ public class Bodega {
         this.ubicacion = ubicacion;
     }
 
+    public LoteMateriaPrima getLoteMateriaPrima() {
+        return loteMateriaPrima;
+    }
+
+    public void setLoteMateriaPrima(LoteMateriaPrima loteMateriaPrima) {
+        this.loteMateriaPrima = loteMateriaPrima;
+    }
+    
     @Override
     public String toString() {
         return nombre;

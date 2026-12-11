@@ -1,40 +1,51 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 package com.zapateria.zapateria.entidades;
 
-/**
- *
- * @author Yesid
- */
 public class Trabajador {
-
-    private String numeroDocumento;
+    
     private String nombre;
     private String apellido;
     private String contacto;
-    private TipoDocumento tipoDocumento;
+    
     private Sexo sexo;
     private NivelEducativo nivelEducativo;
+
+    private TipoDocumento tipoDocumento;
+    private String numeroDocumento;
+    
     private Cargo cargo;
     private Turno turno;
     private AreaEmpresa area;
+    
+    private Contrato contrato;
+    private Nomina nomina;
 
     public Trabajador() {
     }
 
-    public Trabajador(String numeroDocumento, String nombre, String apellido, String contacto, TipoDocumento tipoDocumento, Sexo sexo, NivelEducativo nivelEducativo, Cargo cargo, Turno turno, AreaEmpresa area) {
-        this.numeroDocumento = numeroDocumento;
+    public Trabajador(String numeroDocumento, 
+            String nombre, 
+            String apellido, 
+            String contacto, 
+            TipoDocumento tipoDocumento, 
+            Sexo sexo, 
+            NivelEducativo nivelEducativo, 
+            Cargo cargo, 
+            Turno turno, 
+            AreaEmpresa area, 
+            Contrato contrato,
+            Nomina nomina) {
+        
         this.nombre = nombre;
         this.apellido = apellido;
         this.contacto = contacto;
-        this.tipoDocumento = tipoDocumento;
         this.sexo = sexo;
+        this.tipoDocumento = tipoDocumento;
+        this.numeroDocumento = numeroDocumento;
         this.nivelEducativo = nivelEducativo;
         this.cargo = cargo;
         this.turno = turno;
         this.area = area;
+        
     }
 
     public String getNumeroDocumento() {
@@ -117,9 +128,24 @@ public class Trabajador {
         this.area = area;
     }
 
+    public Contrato getContrato() {
+        return contrato;
+    }
+
+    public void setContrato(Contrato contrato) {
+        this.contrato = contrato;
+    }
+
+    public Nomina getNomina() {
+        return nomina;
+    }
+
+    public void setNomina(Nomina nomina) {
+        this.nomina = nomina;
+    }   
+    
     @Override
     public String toString() {
         return nombre + " " + apellido;
     }
-
 }

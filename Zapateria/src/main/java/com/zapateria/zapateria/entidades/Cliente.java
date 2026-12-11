@@ -1,30 +1,26 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 package com.zapateria.zapateria.entidades;
 
 import java.util.ArrayList;
 import java.util.List;
 
-/**
- *
- * @author Yesid
- */
+
 public class Cliente {
 
     private String nombre;
     private String apellido;
+    
+    private TipoDocumento tipoDocumento;
     private String numeroDocumento;
+    
     private String direccion;
     private String telefono;
     private String correo;
-    private TipoDocumento tipoDocumento;
+    
     private CategoriaCliente categoria;
     private List<DireccionEnvio> direccionesEnvio;
 
     public Cliente() {
-        this.direccionesEnvio = new ArrayList<>();
+        
     }
 
     public Cliente(String nombre, String apellido, String numeroDocumento, String direccion, String telefono, String correo, TipoDocumento tipoDocumento, CategoriaCliente categoria) {

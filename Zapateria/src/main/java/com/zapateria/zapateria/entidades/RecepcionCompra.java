@@ -1,20 +1,11 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 package com.zapateria.zapateria.entidades;
 
 import java.util.ArrayList;
 import java.util.Date;
 import java.util.List;
 
-/**
- *
- * @author Yesid
- */
 public class RecepcionCompra {
 
-    private int idRecepcion;
     private Date fechaRecepcion;
     private OrdenCompra ordenCompra;
     private Bodega bodega;
@@ -24,20 +15,11 @@ public class RecepcionCompra {
         this.detalles = new ArrayList<>();
     }
 
-    public RecepcionCompra(int idRecepcion, Date fechaRecepcion, OrdenCompra ordenCompra, Bodega bodega) {
-        this.idRecepcion = idRecepcion;
+    public RecepcionCompra(Date fechaRecepcion, OrdenCompra ordenCompra, Bodega bodega) {
         this.fechaRecepcion = fechaRecepcion;
         this.ordenCompra = ordenCompra;
         this.bodega = bodega;
         this.detalles = new ArrayList<>();
-    }
-
-    public int getIdRecepcion() {
-        return idRecepcion;
-    }
-
-    public void setIdRecepcion(int idRecepcion) {
-        this.idRecepcion = idRecepcion;
     }
 
     public Date getFechaRecepcion() {

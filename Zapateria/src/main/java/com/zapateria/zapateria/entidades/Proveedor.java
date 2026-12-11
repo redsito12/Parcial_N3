@@ -1,13 +1,5 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 package com.zapateria.zapateria.entidades;
 
-/**
- *
- * @author Yesid
- */
 public class Proveedor {
 
     private String nit;
@@ -15,16 +7,19 @@ public class Proveedor {
     private String telefono;
     private String correo;
     private String direccion;
+    
+    private MateriaPrima materiaPrima;
 
     public Proveedor() {
     }
 
-    public Proveedor(String nit, String razonSocial, String telefono, String correo, String direccion) {
+    public Proveedor(String nit, String razonSocial, String telefono, String correo, String direccion, MateriaPrima materiaPrima) {
         this.nit = nit;
         this.razonSocial = razonSocial;
         this.telefono = telefono;
         this.correo = correo;
         this.direccion = direccion;
+        this.materiaPrima = materiaPrima;
     }
 
     public String getNit() {
@@ -65,6 +60,14 @@ public class Proveedor {
 
     public void setDireccion(String direccion) {
         this.direccion = direccion;
+    }
+
+    public MateriaPrima getMateriaPrima() {
+        return materiaPrima;
+    }
+
+    public void setMateriaPrima(MateriaPrima materiaPrima) {
+        this.materiaPrima = materiaPrima;
     }
 
     @Override

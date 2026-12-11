@@ -1,23 +1,16 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 package com.zapateria.zapateria.entidades;
 
 import java.util.ArrayList;
 import java.util.Date;
 import java.util.List;
 
-/**
- *
- * @author Yesid
- */
 public class OrdenProduccion {
 
     private Date fechaInicio;
     private Date fechaEstimadaEntrega;
     private int cantidad;
     private String estado;
+    
     private VarianteZapato variante;
     private Trabajador encargado;
     private Pedido pedido;

@@ -1,32 +1,22 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 package com.zapateria.zapateria.entidades;
 
 import java.util.Date;
 
-/**
- *
- * @author Yesid
- */
 public class LoteMateriaPrima {
 
     private String codigoLote;
     private Date fechaIngreso;
     private double cantidad;
     private MateriaPrima materiaPrima;
-    private Bodega bodega;
 
     public LoteMateriaPrima() {
     }
 
-    public LoteMateriaPrima(String codigoLote, Date fechaIngreso, double cantidad, MateriaPrima materiaPrima, Bodega bodega) {
+    public LoteMateriaPrima(String codigoLote, Date fechaIngreso, double cantidad, MateriaPrima materiaPrima) {
         this.codigoLote = codigoLote;
         this.fechaIngreso = fechaIngreso;
         this.cantidad = cantidad;
         this.materiaPrima = materiaPrima;
-        this.bodega = bodega;
     }
 
     public String getCodigoLote() {
@@ -59,14 +49,6 @@ public class LoteMateriaPrima {
 
     public void setMateriaPrima(MateriaPrima materiaPrima) {
         this.materiaPrima = materiaPrima;
-    }
-
-    public Bodega getBodega() {
-        return bodega;
-    }
-
-    public void setBodega(Bodega bodega) {
-        this.bodega = bodega;
     }
 
     @Override

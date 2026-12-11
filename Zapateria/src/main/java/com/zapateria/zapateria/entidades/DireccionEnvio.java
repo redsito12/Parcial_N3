@@ -1,26 +1,20 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 package com.zapateria.zapateria.entidades;
 
-/**
- *
- * @author Yesid
- */
 public class DireccionEnvio {
 
     private String direccion;
-    private String contacto;
     private Ciudad ciudad;
+    private Departamento departamento;
+    private String contacto;
 
     public DireccionEnvio() {
     }
 
-    public DireccionEnvio(String direccion, String contacto, Ciudad ciudad) {
+    public DireccionEnvio(String direccion, String contacto, Ciudad ciudad, Departamento departamento) {
         this.direccion = direccion;
         this.contacto = contacto;
         this.ciudad = ciudad;
+        this.departamento = departamento;
     }
 
     public String getDireccion() {
@@ -46,5 +40,15 @@ public class DireccionEnvio {
     public void setCiudad(Ciudad ciudad) {
         this.ciudad = ciudad;
     }
+
+    public Departamento getDepartamento() {
+        return departamento;
+    }
+
+    public void setDepartamento(Departamento departamento) {
+        this.departamento = departamento;
+    }
+    
+    
 
 }

@@ -9,11 +9,18 @@ public class Contrato {
     private Date fechaInicio;
     private Date fechaFin;
     private double salarioPactado;
+    
+    private Trabajador trabajador;
 
     public Contrato() {
     }
 
-    public Contrato(Date fechaInicio, Date fechaFin, double salarioPactado, TipoContrato tipoContrato) {
+    public Contrato(Date fechaInicio, 
+            Date fechaFin, 
+            double salarioPactado, 
+            TipoContrato tipoContrato,
+            Trabajador trabajador
+    ) {
         this.fechaInicio = fechaInicio;
         this.fechaFin = fechaFin;
         this.salarioPactado = salarioPactado;
@@ -51,4 +58,14 @@ public class Contrato {
     public void setTipoContrato(TipoContrato tipoContrato) {
         this.tipoContrato = tipoContrato;
     }
+
+    public Trabajador getTrabajador() {
+        return trabajador;
+    }
+
+    public void setTrabajador(Trabajador trabajador) {
+        this.trabajador = trabajador;
+    }
+    
+    
 }

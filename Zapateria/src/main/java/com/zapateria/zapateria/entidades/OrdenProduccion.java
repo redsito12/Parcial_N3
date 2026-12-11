@@ -6,15 +6,16 @@ import java.util.List;
 
 public class OrdenProduccion {
 
+    private VarianteZapato varianteZapato;
+    private Trabajador trabajador;
+    private Pedido pedido;
+    private List<EtapaProduccion> etapas;
+    
     private Date fechaInicio;
     private Date fechaEstimadaEntrega;
     private int cantidad;
-    private String estado;
     
-    private VarianteZapato variante;
-    private Trabajador encargado;
-    private Pedido pedido;
-    private List<EtapaProduccion> etapas;
+    private String estado;
 
     public OrdenProduccion() {
         this.etapas = new ArrayList<>();
@@ -25,8 +26,8 @@ public class OrdenProduccion {
         this.fechaEstimadaEntrega = fechaEstimadaEntrega;
         this.cantidad = cantidad;
         this.estado = estado;
-        this.variante = variante;
-        this.encargado = encargado;
+        this.varianteZapato = variante;
+        this.trabajador = encargado;
         this.pedido = pedido;
         this.etapas = new ArrayList<>();
     }
@@ -63,20 +64,20 @@ public class OrdenProduccion {
         this.estado = estado;
     }
 
-    public VarianteZapato getVariante() {
-        return variante;
+    public VarianteZapato getVarianteZapato() {
+        return varianteZapato;
     }
 
-    public void setVariante(VarianteZapato variante) {
-        this.variante = variante;
+    public void setVarianteZapato(VarianteZapato varianteZapato) {
+        this.varianteZapato = varianteZapato;
     }
 
-    public Trabajador getEncargado() {
-        return encargado;
+    public Trabajador getTrabajador() {
+        return trabajador;
     }
 
-    public void setEncargado(Trabajador encargado) {
-        this.encargado = encargado;
+    public void setTrabajador(Trabajador trabajador) {
+        this.trabajador = trabajador;
     }
 
     public Pedido getPedido() {
@@ -91,7 +92,7 @@ public class OrdenProduccion {
         return etapas;
     }
 
-    public void setEtapas(List<EtapaProduccion> etapas) {
+    public void setEtapa(List<EtapaProduccion> etapas) {
         this.etapas = etapas;
     }
 

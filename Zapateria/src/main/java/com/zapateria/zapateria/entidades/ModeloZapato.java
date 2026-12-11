@@ -5,7 +5,7 @@ import java.util.List;
 
 public class ModeloZapato {
 
-    private Referencia referencia;
+    private String referencia;
     private String nombre;
     private List<VarianteZapato> variantes;
 
@@ -13,10 +13,34 @@ public class ModeloZapato {
         this.variantes = new ArrayList<>();
     }
 
-    public ModeloZapato(Referencia referencia, String nombre) {
+    public ModeloZapato(String referencia, String nombre) {
         this.referencia = referencia;
         this.nombre = nombre;
         this.variantes = new ArrayList<>();
+    }
+
+    public String getReferencia() {
+        return referencia;
+    }
+
+    public void setReferencia(String referencia) {
+        this.referencia = referencia;
+    }
+
+    public String getNombre() {
+        return nombre;
+    }
+
+    public void setNombre(String nombre) {
+        this.nombre = nombre;
+    }
+
+    public List<VarianteZapato> getVariantes() {
+        return variantes;
+    }
+
+    public void setVariantes(List<VarianteZapato> variantes) {
+        this.variantes = variantes;
     }
 
     @Override

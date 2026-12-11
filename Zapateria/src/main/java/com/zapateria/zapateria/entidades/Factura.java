@@ -5,6 +5,7 @@ import java.util.Date;
 public class Factura {
 
     private String numeroFactura;
+    private Pedido pedido;
     private Date fechaEmision;
     private double subtotal;
     private double impuestos;
@@ -13,12 +14,20 @@ public class Factura {
     public Factura() {
     }
 
-    public Factura(String numeroFactura, Date fechaEmision, double subtotal, double impuestos, double total) {
+    public Factura(
+            String numeroFactura, 
+            Date fechaEmision, 
+            double subtotal, 
+            double impuestos, 
+            double total,
+            Pedido pedido
+    ) {
         this.numeroFactura = numeroFactura;
         this.fechaEmision = fechaEmision;
         this.subtotal = subtotal;
         this.impuestos = impuestos;
         this.total = total;
+        this.pedido = pedido;
     }
 
     public String getNumeroFactura() {
@@ -61,6 +70,14 @@ public class Factura {
         this.total = total;
     }
 
+    public Pedido getPedido() {
+        return pedido;
+    }
+
+    public void setPedido(Pedido pedido) {
+        this.pedido = pedido;
+    }
+    
     @Override
     public String toString() {
         return numeroFactura;

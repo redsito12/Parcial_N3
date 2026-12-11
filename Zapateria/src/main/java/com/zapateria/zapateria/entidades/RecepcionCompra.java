@@ -6,20 +6,17 @@ import java.util.List;
 
 public class RecepcionCompra {
 
-    private Date fechaRecepcion;
     private OrdenCompra ordenCompra;
     private Bodega bodega;
-    private List<DetalleRecepcion> detalles;
+    private Date fechaRecepcion;
 
     public RecepcionCompra() {
-        this.detalles = new ArrayList<>();
     }
 
     public RecepcionCompra(Date fechaRecepcion, OrdenCompra ordenCompra, Bodega bodega) {
         this.fechaRecepcion = fechaRecepcion;
         this.ordenCompra = ordenCompra;
         this.bodega = bodega;
-        this.detalles = new ArrayList<>();
     }
 
     public Date getFechaRecepcion() {
@@ -45,17 +42,4 @@ public class RecepcionCompra {
     public void setBodega(Bodega bodega) {
         this.bodega = bodega;
     }
-
-    public List<DetalleRecepcion> getDetalles() {
-        return detalles;
-    }
-
-    public void setDetalles(List<DetalleRecepcion> detalles) {
-        this.detalles = detalles;
-    }
-
-    public void agregarDetalle(DetalleRecepcion item) {
-        this.detalles.add(item);
-    }
-
 }

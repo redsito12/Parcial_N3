@@ -5,9 +5,9 @@ import java.util.Date;
 public class NotaCredito {
 
     private String numero;
+    private Factura factura;
     private Date fecha;
     private double valor;
-    private Factura factura;
 
     public NotaCredito() {
     }

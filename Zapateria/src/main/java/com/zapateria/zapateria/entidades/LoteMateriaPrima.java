@@ -5,9 +5,9 @@ import java.util.Date;
 public class LoteMateriaPrima {
 
     private String codigoLote;
+    private MateriaPrima materiaPrima;
     private Date fechaIngreso;
     private double cantidad;
-    private MateriaPrima materiaPrima;
 
     public LoteMateriaPrima() {
     }

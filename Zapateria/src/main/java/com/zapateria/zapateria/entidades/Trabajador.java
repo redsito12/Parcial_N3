@@ -16,9 +16,6 @@ public class Trabajador {
     private Turno turno;
     private AreaEmpresa area;
     
-    private Contrato contrato;
-    private Nomina nomina;
-
     public Trabajador() {
     }
 
@@ -31,9 +28,8 @@ public class Trabajador {
             NivelEducativo nivelEducativo, 
             Cargo cargo, 
             Turno turno, 
-            AreaEmpresa area, 
-            Contrato contrato,
-            Nomina nomina) {
+            AreaEmpresa area
+            ) {
         
         this.nombre = nombre;
         this.apellido = apellido;
@@ -127,22 +123,6 @@ public class Trabajador {
     public void setArea(AreaEmpresa area) {
         this.area = area;
     }
-
-    public Contrato getContrato() {
-        return contrato;
-    }
-
-    public void setContrato(Contrato contrato) {
-        this.contrato = contrato;
-    }
-
-    public Nomina getNomina() {
-        return nomina;
-    }
-
-    public void setNomina(Nomina nomina) {
-        this.nomina = nomina;
-    }   
     
     @Override
     public String toString() {

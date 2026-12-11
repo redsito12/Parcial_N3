@@ -6,27 +6,21 @@ import java.util.List;
 
 public class Pedido {
 
+    private Cliente cliente;
+    private DireccionEnvio direccionEnvio;
     private Date fecha;
     private double valorEstimado;
     private EstadoPedido estado;
-    private Cliente cliente;
-    
-    private DireccionEnvio direccionEnvio;
-    private Factura factura;
-    private List<DetallePedido> detalles;
 
     public Pedido() {
-        this.detalles = new ArrayList<>();
     }
 
-    public Pedido(Date fecha, double valorEstimado, EstadoPedido estado, Cliente cliente, DireccionEnvio direccionEnvio, Factura factura) {
+    public Pedido(Date fecha, double valorEstimado, EstadoPedido estado, Cliente cliente, DireccionEnvio direccionEnvio) {
         this.fecha = fecha;
         this.valorEstimado = valorEstimado;
         this.estado = estado;
         this.cliente = cliente;
         this.direccionEnvio = direccionEnvio;
-        this.factura = factura;
-        this.detalles = new ArrayList<>();
     }
 
     public Date getFecha() {
@@ -67,26 +61,6 @@ public class Pedido {
 
     public void setDireccionEnvio(DireccionEnvio direccionEnvio) {
         this.direccionEnvio = direccionEnvio;
-    }
-
-    public Factura getFactura() {
-        return factura;
-    }
-
-    public void setFactura(Factura factura) {
-        this.factura = factura;
-    }
-
-    public List<DetallePedido> getDetalles() {
-        return detalles;
-    }
-
-    public void setDetalles(List<DetallePedido> detalles) {
-        this.detalles = detalles;
-    }
-
-    public void agregarDetalle(DetallePedido item) {
-        this.detalles.add(item);
     }
 
 }

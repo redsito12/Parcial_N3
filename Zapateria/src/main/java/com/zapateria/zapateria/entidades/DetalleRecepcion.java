@@ -5,14 +5,16 @@ public class DetalleRecepcion {
     private double cantidadRecibida;
     private MateriaPrima materiaPrima;
     private LoteMateriaPrima lote;
+    private RecepcionCompra recepcion;
 
     public DetalleRecepcion() {
     }
 
-    public DetalleRecepcion(double cantidadRecibida, MateriaPrima materiaPrima, LoteMateriaPrima lote) {
+    public DetalleRecepcion(double cantidadRecibida, MateriaPrima materiaPrima, LoteMateriaPrima lote, RecepcionCompra recepcion) {
         this.cantidadRecibida = cantidadRecibida;
         this.materiaPrima = materiaPrima;
         this.lote = lote;
+        this.recepcion = recepcion;
     }
 
     public double getCantidadRecibida() {
@@ -29,6 +31,14 @@ public class DetalleRecepcion {
 
     public void setMateriaPrima(MateriaPrima materiaPrima) {
         this.materiaPrima = materiaPrima;
+    }
+
+    public RecepcionCompra getRecepcion() {
+        return recepcion;
+    }
+
+    public void setRecepcion(RecepcionCompra recepcion) {
+        this.recepcion = recepcion;
     }
 
     public LoteMateriaPrima getLote() {

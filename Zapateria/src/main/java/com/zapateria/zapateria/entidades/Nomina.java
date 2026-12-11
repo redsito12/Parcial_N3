@@ -2,15 +2,17 @@ package com.zapateria.zapateria.entidades;
 
 public class Nomina {
 
+    private Trabajador trabajador;
     private String periodo;
     private double totalDeducciones;
 
     public Nomina() {
     }
 
-    public Nomina(String periodo, double totalDeducciones) {
+    public Nomina(String periodo, double totalDeducciones, Trabajador trabajador) {
         this.periodo = periodo;
         this.totalDeducciones = totalDeducciones;
+        this.trabajador = trabajador;
     }
 
     public String getPeriodo() {
@@ -29,4 +31,11 @@ public class Nomina {
         this.totalDeducciones = totalDeducciones;
     }
 
+    public Trabajador getTrabajador() {
+        return trabajador;
+    }
+
+    public void setTrabajador(Trabajador trabajador) {
+        this.trabajador = trabajador;
+    }
 }

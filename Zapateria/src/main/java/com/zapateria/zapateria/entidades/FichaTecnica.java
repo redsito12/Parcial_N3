@@ -1,16 +1,25 @@
 package com.zapateria.zapateria.entidades;
 
 public class FichaTecnica {
-
+    
+    private VarianteZapato varianteZapato;
     private double cantidadRequerida;
     private MateriaPrima materiaPrima;
 
     public FichaTecnica() {
     }
 
-    public FichaTecnica(double cantidadRequerida, MateriaPrima materiaPrima) {
+    public FichaTecnica(VarianteZapato varianteZapato, double cantidadRequerida, MateriaPrima materiaPrima) {
         this.cantidadRequerida = cantidadRequerida;
         this.materiaPrima = materiaPrima;
+    }
+
+    public VarianteZapato getVarianteZapato() {
+        return varianteZapato;
+    }
+
+    public void setVarianteZapato(VarianteZapato varianteZapato) {
+        this.varianteZapato = varianteZapato;
     }
 
     public double getCantidadRequerida() {
